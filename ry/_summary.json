@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-29 22:57:00",
+  "time": "2026-12-01 07:23:58",
   "output_dir": "/home/runner/work/lubin776-tvbox-api-backup/lubin776-tvbox-api-backup/ry",
   "total": 8,
   "success": 5,
@@ -33,9 +33,8 @@
     {
       "name": "柒豪下载",
       "url": "https://raw.gitcode.com/qihao/qihaoyyds/raw/main/版本.json",
-      "file": null,
-      "ok": false,
-      "error": "all failed: HTTP 418"
+      "file": "./ry/柒豪下载.json",
+      "ok": true
     },
     {
       "name": "天神下载",
@@ -52,8 +51,9 @@
     {
       "name": "应用市场一",
       "url": "https://cdn.jsdelivr.net/gh/SimonWang911/simonwangsub@main/appupdate/appupdate.json",
-      "file": "./ry/应用市场一.json",
-      "ok": true
+      "file": null,
+      "ok": false,
+      "error": "all failed: HTTP 403"
     }
   ]
 }
