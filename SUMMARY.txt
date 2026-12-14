@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261213_142302
+TVBox 接口抓取报告  20261214_142151
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -211,20 +211,20 @@ TVBox 接口抓取报告  20261213_142302
   文件: tvbox/小米.json
   成功URL: https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
 
-[菜妮丝] okhttp/3.15
-  状态: JSON
-  文件: tvbox/菜妮丝.json
-  成功URL: https://tv.xn--yhqu5zs87a.top
+[菜妮丝] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [心魔] okhttp/3.15
   状态: JSON
   文件: tvbox/心魔.json
   成功URL: https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json
 
-[分享者] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[分享者] okhttp/3.15
+  状态: TEXT
+  文件: tvbox/分享者.json
+  成功URL: http://hucongrong.web3v.work/风水/fxz/fxz.json
 
 [传说] okhttp/3.15
   状态: TEXT
